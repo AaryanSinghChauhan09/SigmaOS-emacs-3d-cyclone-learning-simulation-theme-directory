@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-cyclone-learning-simulation-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D cyclone learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
