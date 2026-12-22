@@ -4,7 +4,7 @@ Emacs 3D cyclone learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-cyclone-learning-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
